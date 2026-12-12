@@ -2161,3 +2161,22 @@ Exist=1
 "Your new look is ready"="Dit nye udseende er klar"
 "Open Start"="Åbn Start"
 "Done"="Udført"
+
+; Added 2026-12-07 (new strings)
+"Third-party widgets"="Widgets fra tredjeparter"
+"Widgets from other developers. Sign out and back in, or restart Windows, for a change to take effect"="Widgets fra andre udviklere. Log af og på igen, eller genstart Windows, for at en ændring træder i kraft."
+"Allow third-party widgets"="Tillad widgets fra tredjeparter"
+"Always group this app into"="Gruppér altid denne app i"
+"Always group this title / folder into"="Gruppér altid denne titel/mappe i"
+
+; Added 2026-12-08 (new strings)
+"Space between islands"="Afstand mellem øer"
+"The smallest gap between neighbouring islands"="Den mindste afstand mellem øer, der ligger ved siden af hinanden"
+"Version 3.0 (ARM64) Business edition - Windows Insider detected"="Version 3.0 (ARM64) Business-udgave – Windows Insider fundet"
+"Version 3.0 (ARM64) - Windows Insider detected"="Version 3.0 (ARM64) – Windows Insider fundet"
+"Version 3.0 (ARM64) Business edition"="Version 3.0 (ARM64) Business-udgave"
+"Version 3.0 (ARM64)"="Version 3.0 (ARM64)"
+"Version 3.0 Business edition - Windows Insider detected"="Version 3.0 Business-udgave – Windows Insider fundet"
+"Version 3.0 - Windows Insider detected"="Version 3.0 – Windows Insider fundet"
+"Version 3.0 Business edition"="Version 3.0 Business-udgave"
+"Version 3.0"="Version 3.0"
